@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
+        state: "https://www.youtube.com/channel/UCZKt_04u7nOnw-Irkyv-cXA",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
